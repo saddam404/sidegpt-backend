@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+pydantic
+google-api-python-client
+gspread
+oauth2client
+fpdf
+python-telegram-bot==13.7
